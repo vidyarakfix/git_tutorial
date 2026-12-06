@@ -1,0 +1,80 @@
+
+# =================================
+# Python cache files
+# =================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =================================
+# Python virtual environments
+# =================================
+venv/
+.venv/
+env/
+ENV/
+
+# =================================
+# Environment variables and secrets
+# =================================
+.env
+.env.*
+!.env.example
+
+# =================================
+# VS Code settings
+# =================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =================================
+# Python testing
+# =================================
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# =================================
+# Python packaging
+# =================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =================================
+# Jupyter Notebook
+# =================================
+.ipynb_checkpoints/
+
+# =================================
+# Logs and temporary files
+# =================================
+*.log
+*.tmp
+*.bak
+
+# =================================
+# Type checking and linting
+# =================================
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# =================================
+# Operating system files
+# =================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =================================
+# IDE files
+# =================================
+.idea/
+*.swp
+*.swo
